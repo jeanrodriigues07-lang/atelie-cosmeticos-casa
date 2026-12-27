@@ -1,0 +1,2213 @@
+{
+ "meta": {
+  "produto": "Ateliê de Cosméticos em Casa (450+ Receitas)",
+  "idioma": "pt-BR",
+  "versao": "1.0"
+ },
+ "guiaInicioRapido": {
+  "titulo": "Guia de Início Rápido do Ateliê",
+  "intro": [
+   "Seja muito bem-vinda ao seu Ateliê de Cosméticos em Casa! Você acaba de abrir a porta de um universo onde manteigas cremosas, óleos perfumados, sais coloridos e sabonetes macios saem da sua própria cozinha, com a sua assinatura e o seu cuidado.",
+   "Você não precisa de laboratório, de diploma nem de equipamentos caros. Precisa de uma balança, de potes limpos, de paciência para seguir o passo a passo e de vontade de experimentar. As 452 receitas deste acervo foram organizadas em 8 coleções e marcadas por nível (Iniciante, Intermediário e Avançado) para você crescer no seu ritmo.",
+   "Neste guia você encontra tudo o que precisa para começar: os 12 utensílios essenciais, 16 insumos fáceis de achar no Brasil, um roteiro de 5 passos do zero ao primeiro lote, as regras de higiene que protegem a sua pele e a de quem vai usar, e 10 receitas fáceis para estrear com sucesso.",
+   "Comece pequeno: faça lotes de 100 a 200 g, anote tudo e repita o que deu certo. O segredo de um bom ateliê não é a pressa, é a constância. Respire, separe os ingredientes e vamos criar!"
+  ],
+  "comoUsarOAcervo": [
+   "Cada ficha traz ID, nível, tempo de preparo, rendimento, embalagem, ingredientes, passo a passo, temperatura e tempo, equipamentos, validade e armazenamento.",
+   "Receitas com o selo 'Sem fragrância' são ideais para peles sensíveis, gestantes (com orientação médica) e para quem prefere produtos neutros.",
+   "Sempre leia a receita inteira antes de começar e separe e pese todos os ingredientes antes de ligar o fogão.",
+   "Os códigos (MCB, OCB, SBE, LOL, SPB, MPU, BSP, DES) mostram a coleção; o número é a ordem dentro dela."
+  ],
+  "notaPrecos": "Preços médios estimados em reais (R$) com base em varejo online e lojas de insumos; variam por região, marca, volume e data. Use como referência de orçamento, não como tabela oficial.",
+  "utensilsChecklist": [
+   {
+    "name": "Balança digital de precisão (0,1 g)",
+    "description": "Item mais importante do ateliê. Cosmético se mede em gramas, não em colheres. Prefira modelo com precisão de 0,1 g e capacidade de 500 g a 1 kg.",
+    "avgPriceBR": "R$ 35 a R$ 90",
+    "whereToBuy": "Marketplaces (Mercado Livre, Shopee, Amazon), lojas de utilidades e de insumos cosméticos"
+   },
+   {
+    "name": "Béqueres de vidro graduados (100, 250 e 500 ml)",
+    "description": "Resistem ao calor, permitem ver o volume e vão ao banho-maria. Vidro borossilicato é o ideal; também servem medidores de vidro de cozinha.",
+    "avgPriceBR": "R$ 12 a R$ 35 cada",
+    "whereToBuy": "Lojas de laboratório e insumos, marketplaces"
+   },
+   {
+    "name": "Termômetro culinário digital",
+    "description": "Controla a temperatura de derretimento e a de adição de fragrâncias e ativos. Escolha o de haste, com leitura de 0 a 200 °C.",
+    "avgPriceBR": "R$ 25 a R$ 70",
+    "whereToBuy": "Lojas de utilidades, casas de artigos de confeitaria, marketplaces"
+   },
+   {
+    "name": "Panela pequena para banho-maria",
+    "description": "Uma panela dedicada ao ateliê (de preferência inox) com água fervendo suavemente, onde o béquer ou a tigela fica apoiado sem encostar no fundo.",
+    "avgPriceBR": "R$ 25 a R$ 60",
+    "whereToBuy": "Supermercados, lojas de utilidades domésticas"
+   },
+   {
+    "name": "Tigelas de vidro refratário",
+    "description": "Para derreter manteigas e ceras e para misturar. Vidro não absorve cheiro nem mancha. Tenha 2 ou 3 tamanhos.",
+    "avgPriceBR": "R$ 15 a R$ 40 cada",
+    "whereToBuy": "Supermercados e lojas de utilidades"
+   },
+   {
+    "name": "Espátulas de silicone",
+    "description": "Raspam o pote inteiro e não deixam desperdício. Escolha as de peça única, sem emenda onde acumula resíduo.",
+    "avgPriceBR": "R$ 8 a R$ 25",
+    "whereToBuy": "Supermercados, lojas de confeitaria"
+   },
+   {
+    "name": "Batedeira elétrica ou mixer de mão",
+    "description": "Para manteigas batidas, sabonetes batidos e emulsões. O mixer de mão com haste de inox também ajuda a homogeneizar loções.",
+    "avgPriceBR": "R$ 90 a R$ 250",
+    "whereToBuy": "Lojas de eletrodomésticos, marketplaces"
+   },
+   {
+    "name": "Mini fouet de inox",
+    "description": "Mistura emulsões e dissolve pós em líquidos sem fazer bolhas demais. Fácil de higienizar.",
+    "avgPriceBR": "R$ 8 a R$ 20",
+    "whereToBuy": "Lojas de utilidades e confeitaria"
+   },
+   {
+    "name": "Pipetas e conta-gotas",
+    "description": "Dosam óleos essenciais, vitamina E e ativos concentrados. Tenha pipetas descartáveis de 3 ml para não misturar aromas.",
+    "avgPriceBR": "R$ 5 a R$ 20 (pacote)",
+    "whereToBuy": "Lojas de insumos, farmácias de manipulação, marketplaces"
+   },
+   {
+    "name": "Álcool 70% e borrifador",
+    "description": "Higieniza bancada, utensílios e potes. Álcool 70% desinfeta melhor que o 92,8%, que evapora rápido demais para agir.",
+    "avgPriceBR": "R$ 8 a R$ 20",
+    "whereToBuy": "Supermercados e farmácias"
+   },
+   {
+    "name": "Potes e frascos de vidro com tampa",
+    "description": "Vidro âmbar protege da luz e conserva melhor. Compre variados: 30, 60, 100 e 200 ml/g. Esterilize antes de usar.",
+    "avgPriceBR": "R$ 2,50 a R$ 9 cada",
+    "whereToBuy": "Lojas de embalagens cosméticas, marketplaces, atacados de embalagens"
+   },
+   {
+    "name": "Moldes de silicone, papel-toalha, luvas e touca",
+    "description": "Moldes para barras, bombas e pastilhas; luvas e touca para higiene; papel-toalha para forrar a bancada. Reserve um kit só para cosméticos.",
+    "avgPriceBR": "R$ 15 a R$ 45 (kit)",
+    "whereToBuy": "Lojas de artesanato, farmácias, marketplaces"
+   }
+  ],
+  "starterIngredientsBR": [
+   {
+    "name": "Manteiga de karité refinada",
+    "role": "Base nutritiva e emoliente; dá corpo e maciez a manteigas, bálsamos e cremes.",
+    "avgPriceBR": "R$ 55 a R$ 90 / 500 g",
+    "suppliers": "Lojas de insumos cosméticos, marketplaces, atacados de matérias-primas"
+   },
+   {
+    "name": "Manteiga de cacau desodorizada",
+    "role": "Dá firmeza e brilho; ótima para barras, balms e para versões sem cheiro.",
+    "avgPriceBR": "R$ 50 a R$ 85 / 500 g",
+    "suppliers": "Lojas de insumos cosméticos, casas de confeitaria (use a desodorizada)"
+   },
+   {
+    "name": "Óleo de amêndoas doces",
+    "role": "Óleo leve e muito versátil; base de óleos corporais, de massagem e de balms.",
+    "avgPriceBR": "R$ 25 a R$ 45 / 100 ml",
+    "suppliers": "Farmácias, lojas naturais, lojas de insumos"
+   },
+   {
+    "name": "Óleo de coco",
+    "role": "Sólido abaixo de 24 °C; útil em esfoliantes, pastilhas de banho e sabonetes batidos.",
+    "avgPriceBR": "R$ 15 a R$ 35 / 200 ml",
+    "suppliers": "Supermercados e lojas naturais (prefira o extravirgem ou o refinado, conforme a receita)"
+   },
+   {
+    "name": "Óleo de semente de uva",
+    "role": "Toque seco, absorção rápida; bom para pele oleosa e para loções leves.",
+    "avgPriceBR": "R$ 20 a R$ 40 / 100 ml",
+    "suppliers": "Lojas naturais, farmácias de manipulação, marketplaces"
+   },
+   {
+    "name": "Cera de abelha",
+    "role": "Dá consistência a bálsamos e balms e forma uma barreira protetora na pele.",
+    "avgPriceBR": "R$ 20 a R$ 45 / 100 g",
+    "suppliers": "Apicultores, lojas de insumos, feiras e marketplaces"
+   },
+   {
+    "name": "Vitamina E (tocoferol) oleosa",
+    "role": "Antioxidante que ajuda a retardar a rancificação dos óleos e manteigas.",
+    "avgPriceBR": "R$ 12 a R$ 30 / 30 ml",
+    "suppliers": "Farmácias de manipulação, lojas de insumos"
+   },
+   {
+    "name": "Amido de milho",
+    "role": "Dá toque sedoso e seco às manteigas batidas e aos desodorantes.",
+    "avgPriceBR": "R$ 4 a R$ 9 / 200 g",
+    "suppliers": "Supermercados"
+   },
+   {
+    "name": "Açúcar cristal e açúcar mascavo",
+    "role": "Esfoliantes físicos suaves e baratos para corpo, pés e lábios.",
+    "avgPriceBR": "R$ 5 a R$ 12 / kg",
+    "suppliers": "Supermercados"
+   },
+   {
+    "name": "Sal grosso e sal rosa fino",
+    "role": "Base de sais de banho e esfoliantes; relaxantes e perfumáveis.",
+    "avgPriceBR": "R$ 4 a R$ 20 / kg",
+    "suppliers": "Supermercados e lojas naturais"
+   },
+   {
+    "name": "Bicarbonato de sódio",
+    "role": "Neutraliza odores em desodorantes; faz efervescência em bombas de banho.",
+    "avgPriceBR": "R$ 6 a R$ 15 / 200 g",
+    "suppliers": "Supermercados e farmácias"
+   },
+   {
+    "name": "Argila verde e argila branca",
+    "role": "Absorvem oleosidade (verde) ou suavizam (branca); usadas em esfoliantes, desodorantes e máscaras.",
+    "avgPriceBR": "R$ 8 a R$ 20 / 100 g",
+    "suppliers": "Lojas naturais, farmácias, lojas de insumos"
+   },
+   {
+    "name": "Glicerina vegetal",
+    "role": "Umectante: puxa e retém água na pele; entra em loções, sprays e sabonetes.",
+    "avgPriceBR": "R$ 10 a R$ 25 / 250 ml",
+    "suppliers": "Farmácias e lojas de insumos"
+   },
+   {
+    "name": "Óleos essenciais básicos (lavanda, laranja-doce, hortelã-pimenta)",
+    "role": "Perfumam naturalmente e agregam sensação (relaxante, cítrica, refrescante). Sempre diluídos.",
+    "avgPriceBR": "R$ 20 a R$ 60 / 10 ml",
+    "suppliers": "Lojas de aromaterapia, farmácias de manipulação, marketplaces com laudo"
+   },
+   {
+    "name": "Álcool de cereais ou álcool cosmético",
+    "role": "Base de body splashes e perfumes; dispersa o aroma e evapora com frescor.",
+    "avgPriceBR": "R$ 12 a R$ 25 / litro",
+    "suppliers": "Supermercados (álcool de cereais) e lojas de insumos"
+   },
+   {
+    "name": "Corantes cosméticos e micas",
+    "role": "Cor em sais, bombas e lip balms. Use apenas os próprios para cosméticos e sabonetes.",
+    "avgPriceBR": "R$ 8 a R$ 25 / 10 g",
+    "suppliers": "Lojas de insumos para sabonetes e cosméticos"
+   }
+  ],
+  "beginnerRoadmap": [
+   {
+    "step": 1,
+    "title": "Monte o seu cantinho de trabalho",
+    "description": "Escolha uma bancada limpa e livre de crianças e animais. Reserve utensílios exclusivos para o ateliê. Compre primeiro a balança, o termômetro e 6 potes de vidro. Lave tudo e higienize com álcool 70%.",
+    "timeEstimate": "1 tarde",
+    "tip": "Cole a lista de higiene (abaixo) na parede, perto da bancada."
+   },
+   {
+    "step": 2,
+    "title": "Compre o kit inicial de insumos",
+    "description": "Comece com 5 a 6 itens versáteis: manteiga de karité, óleo de amêndoas, cera de abelha, vitamina E, um óleo essencial e açúcar. Eles rendem dezenas de receitas da coleção.",
+    "timeEstimate": "1 a 3 dias (compras)",
+    "tip": "Compre pouco, de fornecedores com data de fabricação, validade e lote."
+   },
+   {
+    "step": 3,
+    "title": "Escolha uma receita Iniciante",
+    "description": "Use uma das 10 receitas do Top 10 Fáceis. Leia a ficha inteira, confira os equipamentos e separe e pese todos os ingredientes antes de começar.",
+    "timeEstimate": "15 min",
+    "tip": "Faça o lote mínimo (100 a 200 g). Errar pequeno custa pouco."
+   },
+   {
+    "step": 4,
+    "title": "Prepare o primeiro lote com calma",
+    "description": "Higienize bancada, potes e utensílios; siga as temperaturas e os tempos da ficha; envase com a espátula; deixe firmar sem tampar até esfriar totalmente.",
+    "timeEstimate": "30 a 60 min",
+    "tip": "Anote data, lote e quaisquer ajustes. Fotografe o resultado."
+   },
+   {
+    "step": 5,
+    "title": "Teste, ajuste e repita",
+    "description": "Faça o teste de toque (veja segurança), observe a textura por alguns dias e anote o que mudaria. Só depois presenteie amigas ou avance para a próxima coleção.",
+    "timeEstimate": "3 a 7 dias",
+    "tip": "Mude uma variável por vez (por exemplo, só a quantidade de cera) para aprender o que cada ingrediente faz."
+   }
+  ],
+  "safetyAndHygiene": [
+   {
+    "title": "Higiene pessoal primeiro",
+    "text": "Lave as mãos com água e sabão por 30 segundos, prenda o cabelo, use touca, luvas e avental limpos. Retire anéis e pulseiras e evite falar sobre o produto aberto."
+   },
+   {
+    "title": "Bancada limpa e desinfetada",
+    "text": "Limpe com água e detergente, seque e borrife álcool 70%. Deixe agir 1 a 2 minutos e deixe secar ao ar. Forre com papel-toalha novo."
+   },
+   {
+    "title": "Esterilização de potes de vidro",
+    "text": "Lave com água quente e detergente, enxágue, ferva em panela com água por 10 minutos (ou leve ao forno a 120 °C por 15 minutos), escorra de boca para baixo sobre papel limpo e deixe secar totalmente. Tampas plásticas: apenas álcool 70% e secagem."
+   },
+   {
+    "title": "Embalagens de plástico e pipetas",
+    "text": "Borrife por dentro com álcool 70%, balance e deixe secar de boca para baixo. Não reutilize embalagens que tiveram outro produto, de cheiro forte ou riscadas."
+   },
+   {
+    "title": "Nada de água sem conservante",
+    "text": "Qualquer produto com água (loções, cremes, sprays, géis, hidrolatos) precisa de conservante adequado e de pH controlado. Produtos 100% oleosos ou anidros (balms, óleos, esfoliantes sem água) são os mais seguros para começar."
+   },
+   {
+    "title": "Nunca mergulhe os dedos no pote",
+    "text": "Use espátulas limpas para retirar o produto, ensine isso a quem for usar e prefira embalagens tipo bisnaga, bomba ou tubo para produtos com água. Dedos levam bactérias e fungos para dentro do pote."
+   },
+   {
+    "title": "Teste de toque (sensibilidade)",
+    "text": "Antes do uso, aplique uma pequena quantidade na dobra do cotovelo ou atrás da orelha, aguarde 24 horas e observe vermelhidão, coceira ou ardência. Se houver reação, lave e não use. Para presentear, avise sobre o teste."
+   },
+   {
+    "title": "Armazenamento e descarte",
+    "text": "Guarde em local fresco, seco e longe da luz direta. Descarte qualquer produto com cheiro azedo/rançoso, manchas, bolor, separação estranha ou mudança de cor. Confie no nariz: na dúvida, jogue fora."
+   }
+  ],
+  "top10EasyRecipeIds": [
+   "MCB-001",
+   "OCB-001",
+   "SBE-018",
+   "LOL-001",
+   "SPB-001",
+   "MPU-001",
+   "BSP-001",
+   "DES-001",
+   "MCB-003",
+   "LOL-002"
+  ],
+  "dicasFinais": [
+   "Anote tudo em um caderno (veja o Bônus 3 – Caderno do Fabricante).",
+   "Meça sempre em gramas na balança; colheres variam muito.",
+   "Óleos essenciais são concentrados: respeite as quantidades das fichas e evite em bebês, gestantes e pets sem orientação profissional.",
+   "Cosméticos artesanais não substituem tratamento dermatológico. Em caso de doença de pele, consulte um médico."
+  ]
+ },
+ "bonus1LocoesCremes": {
+  "titulo": "Guia Completo de Loções e Cremes",
+  "intro": "Loções e cremes são cosméticos com água. Isso muda tudo: a água é o ambiente ideal para bactérias e fungos. Por isso, aqui você aprende a emulsionar com segurança: usar emulsificante certo, controlar temperatura e pH e escolher um conservante cosmético de verdade. Se seguir o passo a passo e a higiene, você terá produtos estáveis, agradáveis e seguros.",
+  "diferencas": {
+   "texto": "A diferença entre loção, creme e leite está na proporção de óleos e ceras (fase oleosa) em relação à água e, por consequência, na viscosidade e na sensação na pele.",
+   "tabela": [
+    {
+     "tipo": "Leite corporal",
+     "faseOleosa": "5 a 10%",
+     "textura": "Muito fluido, escorre do frasco",
+     "sensacao": "Leve, absorção imediata",
+     "indicacao": "Pele normal a oleosa, verão, uso diário",
+     "embalagem": "Frasco com válvula pump"
+    },
+    {
+     "tipo": "Loção",
+     "faseOleosa": "10 a 15%",
+     "textura": "Cremosa fluida, desliza ao inclinar",
+     "sensacao": "Hidratação média, absorção rápida",
+     "indicacao": "Pele normal a mista, uso diário",
+     "embalagem": "Pump ou bisnaga"
+    },
+    {
+     "tipo": "Creme",
+     "faseOleosa": "15 a 30%",
+     "textura": "Encorpado, firme na colher",
+     "sensacao": "Rica, nutritiva, deixa película protetora",
+     "indicacao": "Pele seca, mãos, pés, inverno",
+     "embalagem": "Pote, bisnaga ou tubo"
+    }
+   ]
+  },
+  "fases": [
+   {
+    "nome": "Fase A – Aquosa",
+    "descricao": "Água destilada (nunca de torneira), glicerina, pantenol, extratos glicólicos e ativos hidrossolúveis. Aquecida a 70–75 °C."
+   },
+   {
+    "nome": "Fase B – Oleosa",
+    "descricao": "Emulsificante, álcoois graxos, manteigas, ceras e óleos vegetais. Aquecida a 70–75 °C até derreter por completo."
+   },
+   {
+    "nome": "Fase C – Termossensível",
+    "descricao": "Tudo o que o calor estraga: conservante, vitamina E, fragrâncias e óleos essenciais, extratos e ativos (aloe, probióticos). Entra somente abaixo de 40 °C."
+   }
+  ],
+  "emulsificantes": [
+   {
+    "nome": "Polawax (cera emulsificante não iônica)",
+    "usoTipico": "3 a 6% do total (ou 20 a 25% da fase oleosa)",
+    "comoUsar": "Derretê-lo junto com a fase oleosa a 70–75 °C.",
+    "vantagem": "Muito fácil de encontrar, funciona na maioria das receitas, emulsões estáveis.",
+    "observacao": "Não é considerado 'natural'; boa escolha para quem está começando."
+   },
+   {
+    "nome": "Olivem 1000 (de azeite)",
+    "usoTipico": "3 a 5%",
+    "comoUsar": "Junto à fase oleosa a 70–75 °C; deixar a emulsão repousar 24 h.",
+    "vantagem": "Origem vegetal, toque sedoso, ótimo para pele sensível e creme facial.",
+    "observacao": "Pode precisar de coemulsificante (álcool cetearílico) em fórmulas com muito óleo."
+   },
+   {
+    "nome": "BTMS-50 (catiônico)",
+    "usoTipico": "3 a 6% (cremes) e até 8% (condicionadores)",
+    "comoUsar": "Fase oleosa a 70–75 °C; funciona melhor em pH 4 a 5,5.",
+    "vantagem": "Toque seco e acetinado, condicionante; perfeito para cremes de mãos e produtos capilares.",
+    "observacao": "Não combine com emulsificantes aniônicos (como alguns tensoativos de sabonete)."
+   },
+   {
+    "nome": "Cera autoemulsionante (tipo Lanette N)",
+    "usoTipico": "3 a 5% (leites e loções)",
+    "comoUsar": "Derreter com a fase oleosa a 70–75 °C.",
+    "vantagem": "Econômica e fácil de encontrar em farmácias de manipulação; ótima para leites.",
+    "observacao": "Aniônica; dê preferência a pH próximo de 5,5 a 6."
+   }
+  ],
+  "temperatura": {
+   "faixa": "70 a 75 °C",
+   "regra": "As duas fases devem estar na mesma temperatura (diferença de até 3 °C) quando forem unidas.",
+   "porque": "O emulsificante precisa estar totalmente derretido e as fases na mesma temperatura para formar gotículas pequenas e estáveis. Muito abaixo de 70 °C, ceras recristalizam e a emulsão fica granulada; muito acima de 80 °C, os ativos e o próprio emulsificante podem degradar.",
+   "passos": [
+    "Aqueça em banho-maria, nunca direto no fogo.",
+    "Confira com termômetro limpo, sem encostar no fundo.",
+    "Mantenha 20 minutos a 70–75 °C se quiser reduzir a carga microbiana da água e das manteigas.",
+    "Esfrie mexendo devagar até 40 °C para adicionar a fase C."
+   ]
+  },
+  "ph": {
+   "faixa": "4,5 a 5,5",
+   "explicacao": "A pele tem pH ácido, em torno de 4,7 a 5,5. Produtos com pH muito alcalino agridem a barreira cutânea; pH muito baixo irrita. Além disso, os conservantes só funcionam bem em determinadas faixas.",
+   "comoMedir": "Use fitas de pH de faixa 4 a 7 ou um medidor digital calibrado. Meça a emulsão fria, em temperatura ambiente.",
+   "comoAjustar": [
+    "Para baixar o pH: solução de ácido cítrico a 10% (gota a gota, mexendo, medindo a cada gota).",
+    "Para subir o pH (raro em cremes): solução de bicarbonato de sódio a 10% ou de trietanolamina conforme orientação técnica."
+   ],
+   "obs": "Cremes com ureia e cremes com BTMS têm faixas específicas (veja cada fórmula)."
+  },
+  "conservantes": {
+   "porQueUsar": "Produto com água, mesmo que guardado em geladeira, desenvolve fungos e bactérias em dias. Vitamina E, óleo essencial, vinagre ou extrato de semente de toranja não são conservantes suficientes para emulsões.",
+   "lista": [
+    {
+     "nome": "Nipaguard (ex.: Nipaguard SCP)",
+     "dosagem": "Conforme ficha técnica do fabricante, em geral 0,5 a 1,0%",
+     "observacao": "Liberado em fase fria; amplo espectro; aprovado em muitas formulações."
+    },
+    {
+     "nome": "Spectrastat (ex.: Spectrastat G2)",
+     "dosagem": "Conforme ficha técnica, em geral 0,5 a 1,5%",
+     "observacao": "De origem vegetal parcial; atua em pH amplo e é bem aceito em cosméticos 'naturais'."
+    },
+    {
+     "nome": "Optiphen (ex.: Optiphen Plus)",
+     "dosagem": "Conforme ficha técnica, em geral 0,5 a 1,5%",
+     "observacao": "Líquido, de fácil mistura; atua bem em faixa de pH ácida a levemente neutra."
+    }
+   ],
+   "regras": [
+    "Compre de fornecedor que informe lote, validade e ficha técnica.",
+    "Siga sempre a ficha técnica do fabricante para dosagem e pH.",
+    "Adicione na fase C, abaixo de 40 °C (ou conforme a ficha), e misture por 1 minuto.",
+    "Nunca dobre a dose achando que 'protege mais': pode irritar a pele.",
+    "Preservante não substitui a higiene; trabalhe sempre com utensílios e potes esterilizados."
+   ]
+  },
+  "solucaoDeProblemas": [
+   {
+    "problema": "A emulsão separou (óleo em cima, água embaixo)",
+    "causas": "Fases em temperaturas diferentes; pouco emulsificante; mistura insuficiente; excesso de óleo.",
+    "solucao": "Reaqueça a mistura a 70–75 °C, adicione 0,5 a 1% a mais de emulsificante e bata com mixer por 2 minutos. Em lotes futuros, confira temperaturas e pese com precisão."
+   },
+   {
+    "problema": "Ficou granulado ou com grumos de cera",
+    "causas": "Fase oleosa já esfriando ao ser misturada; manteiga resfriada de modo irregular.",
+    "solucao": "Reaqueça em banho-maria a 70–75 °C até fundir de novo, misture e esfrie mexendo devagar. Para manteigas, derreta sempre por completo e esfrie de forma uniforme."
+   },
+   {
+    "problema": "Ficou muito líquido",
+    "causas": "Pouco álcool graxo ou emulsificante; excesso de água; não esperou 24 h.",
+    "solucao": "Aguarde 24 h. Se persistir, reaqueça e acrescente 0,5 a 1% de álcool cetearílico ou cetílico."
+   },
+   {
+    "problema": "Ficou muito grosso ou pesado",
+    "causas": "Excesso de cera ou álcool graxo; pouca água.",
+    "solucao": "Reaqueça e adicione 3 a 5% de água destilada já aquecida e conservada, mexendo bem. Ajuste a receita no próximo lote."
+   },
+   {
+    "problema": "Está com cheiro azedo ou manchas escuras/esbranquiçadas",
+    "causas": "Contaminação microbiana, falta ou erro de conservante, pote mal esterilizado, mãos sujas.",
+    "solucao": "Descarte o produto inteiro. Revise a higiene, a dose e o pH do conservante e use embalagens com bomba."
+   },
+   {
+    "problema": "Deixa a pele branca ou com sensação pegajosa/oleosa demais",
+    "causas": "Excesso de cera/emulsificante, pouca absorção do emulsificante escolhido, excesso de manteigas pesadas.",
+    "solucao": "Troque 30% da manteiga por óleo leve (semente de uva, girassol), reduza 0,5% do emulsificante e adicione 1% de dimeticona ou 1% de amido de milho."
+   }
+  ],
+  "formulasBase": [
+   {
+    "id": "LC-01",
+    "nome": "Loção Corporal Leve de Uso Diário",
+    "tipo": "Loção (óleo-em-água, fluida)",
+    "emulsificante": "Cera emulsificante Polawax (cera autoemulsionante não iônica)",
+    "descricao": "Loção de absorção rápida, com cerca de 11% de fase oleosa. Ideal para o dia a dia e para clima quente.",
+    "rendimento": "200 g",
+    "ingredientes": [
+     {
+      "fase": "A – Aquosa",
+      "ingrediente": "Água destilada",
+      "percentual": 79.0,
+      "gramas200g": 158.0,
+      "funcao": "Veículo"
+     },
+     {
+      "fase": "A – Aquosa",
+      "ingrediente": "Glicerina vegetal",
+      "percentual": 3,
+      "gramas200g": 6,
+      "funcao": "Umectante"
+     },
+     {
+      "fase": "A – Aquosa",
+      "ingrediente": "D-pantenol (pó)",
+      "percentual": 1,
+      "gramas200g": 2,
+      "funcao": "Hidratante e reparador"
+     },
+     {
+      "fase": "B – Oleosa",
+      "ingrediente": "Polawax",
+      "percentual": 4,
+      "gramas200g": 8,
+      "funcao": "Emulsificante"
+     },
+     {
+      "fase": "B – Oleosa",
+      "ingrediente": "Álcool cetearílico",
+      "percentual": 2,
+      "gramas200g": 4,
+      "funcao": "Espessante e coemulsificante"
+     },
+     {
+      "fase": "B – Oleosa",
+      "ingrediente": "Óleo de semente de uva",
+      "percentual": 7,
+      "gramas200g": 14,
+      "funcao": "Emoliente leve"
+     },
+     {
+      "fase": "B – Oleosa",
+      "ingrediente": "Manteiga de karité refinada",
+      "percentual": 2,
+      "gramas200g": 4,
+      "funcao": "Nutrição e corpo"
+     },
+     {
+      "fase": "C – Termossensível (abaixo de 40 °C)",
+      "ingrediente": "Conservante (Nipaguard SCP, Spectrastat ou Optiphen)",
+      "percentual": 1,
+      "gramas200g": 2,
+      "funcao": "Conservação (dose conforme ficha técnica)"
+     },
+     {
+      "fase": "C – Termossensível (abaixo de 40 °C)",
+      "ingrediente": "Vitamina E oleosa",
+      "percentual": 0.5,
+      "gramas200g": 1.0,
+      "funcao": "Antioxidante"
+     },
+     {
+      "fase": "C – Termossensível (abaixo de 40 °C)",
+      "ingrediente": "Óleo essencial de lavanda",
+      "percentual": 0.5,
+      "gramas200g": 1.0,
+      "funcao": "Fragrância"
+     }
+    ],
+    "passoAPasso": [
+     "Higienize bancada, béqueres, fouet, espátulas e potes com álcool 70% e deixe secar. Pese todos os ingredientes na balança digital, cada fase em seu béquer.",
+     "Fase A: misture a água destilada com os demais ingredientes aquosos (glicerina, pantenol etc.) e aqueça em banho-maria até 70–75 °C.",
+     "Fase B: em outro béquer, derreta emulsificante, álcool graxo, manteigas e óleos em banho-maria até 70–75 °C, mexendo até ficar totalmente líquido e transparente.",
+     "Com as duas fases na mesma temperatura (diferença máxima de 3 °C), despeje a fase A sobre a fase B (ou conforme o fabricante do emulsificante) em fio fino, mexendo sempre com fouet ou mixer por 2 a 3 minutos.",
+     "Retire do calor e continue mexendo devagar, em movimentos constantes, até a emulsão esfriar a cerca de 40 °C. Raspe as laterais para não ficar nada sem misturar.",
+     "Fase C (abaixo de 40 °C): adicione conservante, vitamina E, ativos e fragrância, misturando bem por 1 minuto. Meça o pH com fita ou medidor e ajuste com ácido cítrico (solução 10%, gota a gota) até a faixa-alvo.",
+     "Envase com a espátula em potes ou bisnagas esterilizados, deixe esfriar totalmente destampado coberto com papel limpo e só então tampe. Rotule com nome, data e lote. Aguarde 24 h antes de avaliar a textura final."
+    ],
+    "phAlvo": "4,5 a 5,5",
+    "modoDeUso": "Aplicar na pele limpa e levemente úmida, uma ou duas vezes ao dia.",
+    "validade": "6 meses fechado; 3 meses após aberto, com conservante.",
+    "embalagem": "Frasco com válvula pump de 200 ml (ideal) ou bisnaga.",
+    "dicaDoAteliê": "O Polawax gera emulsões firmes: se quiser mais fluida, retire 0,5% de álcool cetearílico.",
+    "versaoSemFragrancia": "Retire o óleo essencial e some 0,5% à água."
+   },
+   {
+    "id": "CR-02",
+    "nome": "Creme Corporal Nutritivo de Karité",
+    "tipo": "Creme (óleo-em-água, encorpado)",
+    "emulsificante": "Olivem 1000 (emulsificante vegetal)",
+    "descricao": "Creme rico para pele seca, com cerca de 16% de fase oleosa e toque aveludado.",
+    "rendimento": "200 g",
+    "ingredientes": [
+     {
+      "fase": "A – Aquosa",
+      "ingrediente": "Água destilada",
+      "percentual": 72.0,
+      "gramas200g": 144.0,
+      "funcao": "Veículo"
+     },
+     {
+      "fase": "A – Aquosa",
+      "ingrediente": "Glicerina vegetal",
+      "percentual": 4,
+      "gramas200g": 8,
+      "funcao": "Umectante"
+     },
+     {
+      "fase": "A – Aquosa",
+      "ingrediente": "D-pantenol (pó)",
+      "percentual": 1,
+      "gramas200g": 2,
+      "funcao": "Hidratante"
+     },
+     {
+      "fase": "B – Oleosa",
+      "ingrediente": "Olivem 1000",
+      "percentual": 5,
+      "gramas200g": 10,
+      "funcao": "Emulsificante"
+     },
+     {
+      "fase": "B – Oleosa",
+      "ingrediente": "Álcool cetearílico",
+      "percentual": 3,
+      "gramas200g": 6,
+      "funcao": "Consistência"
+     },
+     {
+      "fase": "B – Oleosa",
+      "ingrediente": "Manteiga de karité refinada",
+      "percentual": 7,
+      "gramas200g": 14,
+      "funcao": "Nutrição profunda"
+     },
+     {
+      "fase": "B – Oleosa",
+      "ingrediente": "Óleo de abacate",
+      "percentual": 6,
+      "gramas200g": 12,
+      "funcao": "Emoliente rico"
+     },
+     {
+      "fase": "C – Termossensível (abaixo de 40 °C)",
+      "ingrediente": "Conservante (Nipaguard SCP, Spectrastat ou Optiphen)",
+      "percentual": 1,
+      "gramas200g": 2,
+      "funcao": "Conservação"
+     },
+     {
+      "fase": "C – Termossensível (abaixo de 40 °C)",
+      "ingrediente": "Vitamina E oleosa",
+      "percentual": 0.5,
+      "gramas200g": 1.0,
+      "funcao": "Antioxidante"
+     },
+     {
+      "fase": "C – Termossensível (abaixo de 40 °C)",
+      "ingrediente": "Óleo essencial de laranja-doce",
+      "percentual": 0.5,
+      "gramas200g": 1.0,
+      "funcao": "Fragrância"
+     }
+    ],
+    "passoAPasso": [
+     "Higienize bancada, béqueres, fouet, espátulas e potes com álcool 70% e deixe secar. Pese todos os ingredientes na balança digital, cada fase em seu béquer.",
+     "Fase A: misture a água destilada com os demais ingredientes aquosos (glicerina, pantenol etc.) e aqueça em banho-maria até 70–75 °C.",
+     "Fase B: em outro béquer, derreta emulsificante, álcool graxo, manteigas e óleos em banho-maria até 70–75 °C, mexendo até ficar totalmente líquido e transparente.",
+     "Com as duas fases na mesma temperatura (diferença máxima de 3 °C), despeje a fase A sobre a fase B (ou conforme o fabricante do emulsificante) em fio fino, mexendo sempre com fouet ou mixer por 2 a 3 minutos.",
+     "Retire do calor e continue mexendo devagar, em movimentos constantes, até a emulsão esfriar a cerca de 40 °C. Raspe as laterais para não ficar nada sem misturar.",
+     "Fase C (abaixo de 40 °C): adicione conservante, vitamina E, ativos e fragrância, misturando bem por 1 minuto. Meça o pH com fita ou medidor e ajuste com ácido cítrico (solução 10%, gota a gota) até a faixa-alvo.",
+     "Envase com a espátula em potes ou bisnagas esterilizados, deixe esfriar totalmente destampado coberto com papel limpo e só então tampe. Rotule com nome, data e lote. Aguarde 24 h antes de avaliar a textura final."
+    ],
+    "phAlvo": "5,0 a 5,5",
+    "modoDeUso": "Aplicar após o banho, massageando até absorver.",
+    "validade": "6 meses fechado; 3 meses após aberto.",
+    "embalagem": "Pote de vidro âmbar 200 g ou bisnaga/airless.",
+    "dicaDoAteliê": "O Olivem 1000 forma cristais líquidos: espere 24 h e o creme ficará mais cremoso.",
+    "versaoSemFragrancia": "Omita a fragrância e some 0,5% à água."
+   },
+   {
+    "id": "LE-03",
+    "nome": "Leite Corporal Ultraleve de Girassol",
+    "tipo": "Leite (óleo-em-água, bem fluido)",
+    "emulsificante": "Cera autoemulsionante (tipo Lanette N)",
+    "descricao": "Textura de leite para espalhar com facilidade, só 8% de fase oleosa. Ótimo para clima quente e para o dia a dia.",
+    "rendimento": "200 g",
+    "ingredientes": [
+     {
+      "fase": "A – Aquosa",
+      "ingrediente": "Água destilada",
+      "percentual": 81.7,
+      "gramas200g": 163.4,
+      "funcao": "Veículo"
+     },
+     {
+      "fase": "A – Aquosa",
+      "ingrediente": "Glicerina vegetal",
+      "percentual": 3,
+      "gramas200g": 6,
+      "funcao": "Umectante"
+     },
+     {
+      "fase": "A – Aquosa",
+      "ingrediente": "Extrato glicólico de camomila",
+      "percentual": 2,
+      "gramas200g": 4,
+      "funcao": "Calmante"
+     },
+     {
+      "fase": "B – Oleosa",
+      "ingrediente": "Cera autoemulsionante",
+      "percentual": 3.5,
+      "gramas200g": 7.0,
+      "funcao": "Emulsificante"
+     },
+     {
+      "fase": "B – Oleosa",
+      "ingrediente": "Álcool cetílico",
+      "percentual": 1,
+      "gramas200g": 2,
+      "funcao": "Espessante leve"
+     },
+     {
+      "fase": "B – Oleosa",
+      "ingrediente": "Óleo de girassol",
+      "percentual": 5,
+      "gramas200g": 10,
+      "funcao": "Emoliente leve"
+     },
+     {
+      "fase": "B – Oleosa",
+      "ingrediente": "Óleo de amêndoas doces",
+      "percentual": 2,
+      "gramas200g": 4,
+      "funcao": "Toque sedoso"
+     },
+     {
+      "fase": "C – Termossensível (abaixo de 40 °C)",
+      "ingrediente": "Conservante (Nipaguard SCP, Spectrastat ou Optiphen)",
+      "percentual": 1,
+      "gramas200g": 2,
+      "funcao": "Conservação"
+     },
+     {
+      "fase": "C – Termossensível (abaixo de 40 °C)",
+      "ingrediente": "Vitamina E oleosa",
+      "percentual": 0.5,
+      "gramas200g": 1.0,
+      "funcao": "Antioxidante"
+     },
+     {
+      "fase": "C – Termossensível (abaixo de 40 °C)",
+      "ingrediente": "Óleo essencial de camomila-romana",
+      "percentual": 0.3,
+      "gramas200g": 0.6,
+      "funcao": "Fragrância"
+     }
+    ],
+    "passoAPasso": [
+     "Higienize bancada, béqueres, fouet, espátulas e potes com álcool 70% e deixe secar. Pese todos os ingredientes na balança digital, cada fase em seu béquer.",
+     "Fase A: misture a água destilada com os demais ingredientes aquosos (glicerina, pantenol etc.) e aqueça em banho-maria até 70–75 °C.",
+     "Fase B: em outro béquer, derreta emulsificante, álcool graxo, manteigas e óleos em banho-maria até 70–75 °C, mexendo até ficar totalmente líquido e transparente.",
+     "Com as duas fases na mesma temperatura (diferença máxima de 3 °C), despeje a fase A sobre a fase B (ou conforme o fabricante do emulsificante) em fio fino, mexendo sempre com fouet ou mixer por 2 a 3 minutos.",
+     "Retire do calor e continue mexendo devagar, em movimentos constantes, até a emulsão esfriar a cerca de 40 °C. Raspe as laterais para não ficar nada sem misturar.",
+     "Fase C (abaixo de 40 °C): adicione conservante, vitamina E, ativos e fragrância, misturando bem por 1 minuto. Meça o pH com fita ou medidor e ajuste com ácido cítrico (solução 10%, gota a gota) até a faixa-alvo.",
+     "Envase com a espátula em potes ou bisnagas esterilizados, deixe esfriar totalmente destampado coberto com papel limpo e só então tampe. Rotule com nome, data e lote. Aguarde 24 h antes de avaliar a textura final."
+    ],
+    "phAlvo": "4,5 a 5,5",
+    "modoDeUso": "Aplicar em todo o corpo após o banho; indicado para uso diário.",
+    "validade": "6 meses fechado; 3 meses após aberto.",
+    "embalagem": "Frasco com válvula pump, 200 ml.",
+    "dicaDoAteliê": "Se ficar muito líquido, aumente 0,5% o álcool cetílico na próxima batelada.",
+    "versaoSemFragrancia": "Retire o óleo essencial e some 0,3% à água."
+   },
+   {
+    "id": "CM-04",
+    "nome": "Creme de Mãos Reparador com BTMS",
+    "tipo": "Creme de mãos (óleo-em-água, toque seco)",
+    "emulsificante": "BTMS-50 (emulsificante catiônico)",
+    "descricao": "Creme de absorção rápida e acabamento acetinado, com cupuaçu e pantenol. Não deixa as mãos oleosas.",
+    "rendimento": "200 g",
+    "ingredientes": [
+     {
+      "fase": "A – Aquosa",
+      "ingrediente": "Água destilada",
+      "percentual": 75.0,
+      "gramas200g": 150.0,
+      "funcao": "Veículo"
+     },
+     {
+      "fase": "A – Aquosa",
+      "ingrediente": "Glicerina vegetal",
+      "percentual": 4,
+      "gramas200g": 8,
+      "funcao": "Umectante"
+     },
+     {
+      "fase": "A – Aquosa",
+      "ingrediente": "D-pantenol (pó)",
+      "percentual": 2,
+      "gramas200g": 4,
+      "funcao": "Reparador"
+     },
+     {
+      "fase": "B – Oleosa",
+      "ingrediente": "BTMS-50",
+      "percentual": 4,
+      "gramas200g": 8,
+      "funcao": "Emulsificante e condicionante"
+     },
+     {
+      "fase": "B – Oleosa",
+      "ingrediente": "Álcool cetearílico",
+      "percentual": 2,
+      "gramas200g": 4,
+      "funcao": "Estrutura"
+     },
+     {
+      "fase": "B – Oleosa",
+      "ingrediente": "Manteiga de cupuaçu",
+      "percentual": 5,
+      "gramas200g": 10,
+      "funcao": "Nutrição e barreira"
+     },
+     {
+      "fase": "B – Oleosa",
+      "ingrediente": "Óleo de amêndoas doces",
+      "percentual": 5,
+      "gramas200g": 10,
+      "funcao": "Emoliente"
+     },
+     {
+      "fase": "B – Oleosa",
+      "ingrediente": "Dimeticona (opcional, para toque seco)",
+      "percentual": 1,
+      "gramas200g": 2,
+      "funcao": "Proteção e sedosidade"
+     },
+     {
+      "fase": "C – Termossensível (abaixo de 40 °C)",
+      "ingrediente": "Conservante (Nipaguard SCP, Spectrastat ou Optiphen)",
+      "percentual": 1,
+      "gramas200g": 2,
+      "funcao": "Conservação"
+     },
+     {
+      "fase": "C – Termossensível (abaixo de 40 °C)",
+      "ingrediente": "Vitamina E oleosa",
+      "percentual": 0.5,
+      "gramas200g": 1.0,
+      "funcao": "Antioxidante"
+     },
+     {
+      "fase": "C – Termossensível (abaixo de 40 °C)",
+      "ingrediente": "Óleo essencial de tangerina",
+      "percentual": 0.5,
+      "gramas200g": 1.0,
+      "funcao": "Fragrância"
+     }
+    ],
+    "passoAPasso": [
+     "Higienize bancada, béqueres, fouet, espátulas e potes com álcool 70% e deixe secar. Pese todos os ingredientes na balança digital, cada fase em seu béquer.",
+     "Fase A: misture a água destilada com os demais ingredientes aquosos (glicerina, pantenol etc.) e aqueça em banho-maria até 70–75 °C.",
+     "Fase B: em outro béquer, derreta emulsificante, álcool graxo, manteigas e óleos em banho-maria até 70–75 °C, mexendo até ficar totalmente líquido e transparente.",
+     "Com as duas fases na mesma temperatura (diferença máxima de 3 °C), despeje a fase A sobre a fase B (ou conforme o fabricante do emulsificante) em fio fino, mexendo sempre com fouet ou mixer por 2 a 3 minutos.",
+     "Retire do calor e continue mexendo devagar, em movimentos constantes, até a emulsão esfriar a cerca de 40 °C. Raspe as laterais para não ficar nada sem misturar.",
+     "Se usar dimeticona, adicione-a ainda quente, junto à fase B, e misture bem.",
+     "Fase C (abaixo de 40 °C): adicione conservante, vitamina E, ativos e fragrância, misturando bem por 1 minuto. Meça o pH com fita ou medidor e ajuste com ácido cítrico (solução 10%, gota a gota) até a faixa-alvo.",
+     "Envase com a espátula em potes ou bisnagas esterilizados, deixe esfriar totalmente destampado coberto com papel limpo e só então tampe. Rotule com nome, data e lote. Aguarde 24 h antes de avaliar a textura final."
+    ],
+    "phAlvo": "4,5 a 5,5",
+    "modoDeUso": "Aplicar nas mãos limpas quantas vezes precisar, principalmente após lavá-las.",
+    "validade": "6 meses fechado; 3 meses após aberto.",
+    "embalagem": "Bisnaga de 50 a 100 g ou tubo airless.",
+    "dicaDoAteliê": "O BTMS fica mais estável em pH ácido; se o creme afinar, confira o pH.",
+    "versaoSemFragrancia": "Retire o óleo essencial e some 0,5% à água."
+   },
+   {
+    "id": "CF-05",
+    "nome": "Creme Facial Leve com Aloe e Rosa Mosqueta",
+    "tipo": "Creme facial (óleo-em-água, leve)",
+    "emulsificante": "Olivem 1000",
+    "descricao": "Creme de textura leve para o rosto, com gel de aloe vera, jojoba e rosa mosqueta. Hidrata sem pesar.",
+    "rendimento": "200 g",
+    "ingredientes": [
+     {
+      "fase": "A – Aquosa",
+      "ingrediente": "Água destilada",
+      "percentual": 67.5,
+      "gramas200g": 135.0,
+      "funcao": "Veículo"
+     },
+     {
+      "fase": "A – Aquosa",
+      "ingrediente": "Glicerina vegetal",
+      "percentual": 3,
+      "gramas200g": 6,
+      "funcao": "Umectante"
+     },
+     {
+      "fase": "A – Aquosa",
+      "ingrediente": "D-pantenol (pó)",
+      "percentual": 1,
+      "gramas200g": 2,
+      "funcao": "Calmante"
+     },
+     {
+      "fase": "B – Oleosa",
+      "ingrediente": "Olivem 1000",
+      "percentual": 4,
+      "gramas200g": 8,
+      "funcao": "Emulsificante"
+     },
+     {
+      "fase": "B – Oleosa",
+      "ingrediente": "Álcool cetearílico",
+      "percentual": 2,
+      "gramas200g": 4,
+      "funcao": "Consistência"
+     },
+     {
+      "fase": "B – Oleosa",
+      "ingrediente": "Óleo de jojoba",
+      "percentual": 5,
+      "gramas200g": 10,
+      "funcao": "Emoliente (semelhante ao sebo)"
+     },
+     {
+      "fase": "B – Oleosa",
+      "ingrediente": "Óleo de rosa mosqueta",
+      "percentual": 3,
+      "gramas200g": 6,
+      "funcao": "Renovação e maciez"
+     },
+     {
+      "fase": "B – Oleosa",
+      "ingrediente": "Manteiga de manga",
+      "percentual": 3,
+      "gramas200g": 6,
+      "funcao": "Nutrição leve"
+     },
+     {
+      "fase": "C – Termossensível (abaixo de 40 °C)",
+      "ingrediente": "Gel de aloe vera (com conservante)",
+      "percentual": 10,
+      "gramas200g": 20,
+      "funcao": "Hidratação e frescor"
+     },
+     {
+      "fase": "C – Termossensível (abaixo de 40 °C)",
+      "ingrediente": "Conservante (Nipaguard SCP, Spectrastat ou Optiphen)",
+      "percentual": 1,
+      "gramas200g": 2,
+      "funcao": "Conservação"
+     },
+     {
+      "fase": "C – Termossensível (abaixo de 40 °C)",
+      "ingrediente": "Vitamina E oleosa",
+      "percentual": 0.5,
+      "gramas200g": 1.0,
+      "funcao": "Antioxidante"
+     }
+    ],
+    "passoAPasso": [
+     "Higienize bancada, béqueres, fouet, espátulas e potes com álcool 70% e deixe secar. Pese todos os ingredientes na balança digital, cada fase em seu béquer.",
+     "Fase A: misture a água destilada com os demais ingredientes aquosos (glicerina, pantenol etc.) e aqueça em banho-maria até 70–75 °C.",
+     "Fase B: em outro béquer, derreta emulsificante, álcool graxo, manteigas e óleos em banho-maria até 70–75 °C, mexendo até ficar totalmente líquido e transparente.",
+     "Com as duas fases na mesma temperatura (diferença máxima de 3 °C), despeje a fase A sobre a fase B (ou conforme o fabricante do emulsificante) em fio fino, mexendo sempre com fouet ou mixer por 2 a 3 minutos.",
+     "Retire do calor e continue mexendo devagar, em movimentos constantes, até a emulsão esfriar a cerca de 40 °C. Raspe as laterais para não ficar nada sem misturar.",
+     "Fase C (abaixo de 40 °C): adicione conservante, vitamina E, ativos e fragrância, misturando bem por 1 minuto. Meça o pH com fita ou medidor e ajuste com ácido cítrico (solução 10%, gota a gota) até a faixa-alvo.",
+     "Envase com a espátula em potes ou bisnagas esterilizados, deixe esfriar totalmente destampado coberto com papel limpo e só então tampe. Rotule com nome, data e lote. Aguarde 24 h antes de avaliar a textura final."
+    ],
+    "phAlvo": "4,8 a 5,5 (pele)",
+    "modoDeUso": "Aplicar na pele limpa pela manhã e à noite. Use filtro solar durante o dia.",
+    "validade": "4 meses fechado; 2 meses após aberto. Preferir bisnaga ou airless.",
+    "embalagem": "Pote de vidro de 30 a 50 g ou airless 30 ml.",
+    "dicaDoAteliê": "Rosa mosqueta oxida rápido; guarde o óleo na geladeira e use o creme em até 4 meses.",
+    "versaoSemFragrancia": "Esta fórmula já nasce sem fragrância. Não adicione perfume em cremes faciais."
+   },
+   {
+    "id": "CP-06",
+    "nome": "Creme Intensivo para Pés com Ureia",
+    "tipo": "Creme (óleo-em-água, encorpado)",
+    "emulsificante": "Polawax",
+    "descricao": "Creme espesso para calcanhares ressecados, com 5% de ureia (queratolítica suave) e manteigas ricas.",
+    "rendimento": "200 g",
+    "ingredientes": [
+     {
+      "fase": "A – Aquosa",
+      "ingrediente": "Água destilada",
+      "percentual": 67.2,
+      "gramas200g": 134.4,
+      "funcao": "Veículo"
+     },
+     {
+      "fase": "A – Aquosa",
+      "ingrediente": "Glicerina vegetal",
+      "percentual": 4,
+      "gramas200g": 8,
+      "funcao": "Umectante"
+     },
+     {
+      "fase": "A – Aquosa",
+      "ingrediente": "Ureia cosmética",
+      "percentual": 5,
+      "gramas200g": 10,
+      "funcao": "Hidratação e amaciamento da pele grossa"
+     },
+     {
+      "fase": "B – Oleosa",
+      "ingrediente": "Polawax",
+      "percentual": 5,
+      "gramas200g": 10,
+      "funcao": "Emulsificante"
+     },
+     {
+      "fase": "B – Oleosa",
+      "ingrediente": "Álcool cetearílico",
+      "percentual": 3,
+      "gramas200g": 6,
+      "funcao": "Consistência"
+     },
+     {
+      "fase": "B – Oleosa",
+      "ingrediente": "Manteiga de karité refinada",
+      "percentual": 8,
+      "gramas200g": 16,
+      "funcao": "Nutrição"
+     },
+     {
+      "fase": "B – Oleosa",
+      "ingrediente": "Óleo de coco fracionado",
+      "percentual": 6,
+      "gramas200g": 12,
+      "funcao": "Emoliente"
+     },
+     {
+      "fase": "C – Termossensível (abaixo de 40 °C)",
+      "ingrediente": "Conservante (Nipaguard SCP, Spectrastat ou Optiphen)",
+      "percentual": 1,
+      "gramas200g": 2,
+      "funcao": "Conservação"
+     },
+     {
+      "fase": "C – Termossensível (abaixo de 40 °C)",
+      "ingrediente": "Vitamina E oleosa",
+      "percentual": 0.5,
+      "gramas200g": 1.0,
+      "funcao": "Antioxidante"
+     },
+     {
+      "fase": "C – Termossensível (abaixo de 40 °C)",
+      "ingrediente": "Óleo essencial de hortelã-pimenta",
+      "percentual": 0.3,
+      "gramas200g": 0.6,
+      "funcao": "Frescor"
+     }
+    ],
+    "passoAPasso": [
+     "Higienize bancada, béqueres, fouet, espátulas e potes com álcool 70% e deixe secar. Pese todos os ingredientes na balança digital, cada fase em seu béquer.",
+     "Fase A: misture a água destilada com os demais ingredientes aquosos (glicerina, pantenol etc.) e aqueça em banho-maria até 70–75 °C.",
+     "Fase B: em outro béquer, derreta emulsificante, álcool graxo, manteigas e óleos em banho-maria até 70–75 °C, mexendo até ficar totalmente líquido e transparente.",
+     "Com as duas fases na mesma temperatura (diferença máxima de 3 °C), despeje a fase A sobre a fase B (ou conforme o fabricante do emulsificante) em fio fino, mexendo sempre com fouet ou mixer por 2 a 3 minutos.",
+     "Retire do calor e continue mexendo devagar, em movimentos constantes, até a emulsão esfriar a cerca de 40 °C. Raspe as laterais para não ficar nada sem misturar.",
+     "Dissolva a ureia na fase A antes de aquecer. Ela é sensível a calor prolongado: não passe de 75 °C nem prolongue o aquecimento.",
+     "Fase C (abaixo de 40 °C): adicione conservante, vitamina E, ativos e fragrância, misturando bem por 1 minuto. Meça o pH com fita ou medidor e ajuste com ácido cítrico (solução 10%, gota a gota) até a faixa-alvo.",
+     "Envase com a espátula em potes ou bisnagas esterilizados, deixe esfriar totalmente destampado coberto com papel limpo e só então tampe. Rotule com nome, data e lote. Aguarde 24 h antes de avaliar a textura final."
+    ],
+    "phAlvo": "5,0 a 6,0 (a ureia pede pH próximo de 5,5)",
+    "modoDeUso": "Aplicar nos pés limpos e secos à noite; usar meias de algodão para potencializar.",
+    "validade": "4 meses fechado; 2 meses após aberto.",
+    "embalagem": "Pote de 100 g ou bisnaga de 100 g.",
+    "dicaDoAteliê": "Não use em pele machucada ou com fissuras profundas. Em diabéticos, só com orientação médica.",
+    "versaoSemFragrancia": "Retire o óleo essencial e some 0,3% à água."
+   }
+  ],
+  "checklistAntesDeEnvasar": [
+   "Produto sem grumos, uniforme e com cor homogênea.",
+   "pH entre 4,5 e 5,5.",
+   "Cheiro agradável e característico.",
+   "Rotulado com nome, data de fabricação e lote.",
+   "Amostra separada para teste de estabilidade (3 a 7 dias)."
+  ]
+ },
+ "bonus2SubstituicoesBR": {
+  "titulo": "Guia de Substituição de Ingredientes no Brasil",
+  "intro": "Faltou um ingrediente? Está caro ou difícil de achar na sua cidade? Use as tabelas abaixo para trocar com segurança. Regra de ouro: troque um ingrediente por vez, anote e faça um lote pequeno de teste (50 a 100 g) antes de repetir em quantidade maior. Os pontos de fusão são aproximados e variam por lote e fornecedor.",
+  "regrasGerais": [
+   "Troque sempre por um ingrediente da mesma família (manteiga por manteiga, óleo por óleo, cera por cera).",
+   "Mantenha o peso total da receita: se tirar 10 g de um item, coloque 10 g do substituto.",
+   "Substituições de ceras e manteigas alteram a firmeza: ajuste em lotes pequenos.",
+   "Em receitas com água e conservante, não troque emulsificante nem conservante sem conferir a ficha técnica.",
+   "Anote cada alteração no Caderno do Fabricante (Bônus 3)."
+  ],
+  "manteigas": {
+   "colunas": [
+    "Ingrediente",
+    "Característica",
+    "Substituir por",
+    "Proporção",
+    "Efeito na receita / observação"
+   ],
+   "linhas": [
+    [
+     "Manteiga de karité",
+     "Mole-firme, graxa, toque rico. Funde em torno de 32–45 °C.",
+     "Manteiga de manga (1:1) / cupuaçu (1:1) / ucuúba (0,8:1)",
+     "1:1 (manga e cupuaçu); 0,8:1 (ucuúba)",
+     "Manga: mais leve e menos graxa. Cupuaçu: mais macia, ótima absorção. Ucuúba: mais dura; use menos."
+    ],
+    [
+     "Manteiga de cacau",
+     "Muito dura e quebradiça, funde em torno de 34–38 °C, aroma de chocolate (ou desodorizada).",
+     "Manteiga de manga (1:1) / ucuúba (1:1) / karité (1,2:1 + 5% de cera)",
+     "1:1 a 1,2:1",
+     "Perde um pouco de 'estalo' e firmeza; compense com 2–5% de cera para barras."
+    ],
+    [
+     "Manteiga de manga",
+     "Firme e leve, toque seco; funde em torno de 34–38 °C.",
+     "Karité (1:1) / cupuaçu (1:1) / cacau (0,8:1)",
+     "1:1",
+     "Karité deixa o produto mais denso; cupuaçu mais macio; cacau mais firme."
+    ],
+    [
+     "Manteiga de cupuaçu",
+     "Macia e muito emoliente, absorve bem água; funde em torno de 30–35 °C.",
+     "Manteiga de karité (1:1) / manga (1:1) / ucuúba (0,7:1)",
+     "1:1",
+     "Karité fica menos 'aveludada'; ucuúba endurece, use menos."
+    ],
+    [
+     "Manteiga de ucuúba",
+     "Dura e aromática, funde em torno de 35–40 °C, ótima ação protetora.",
+     "Manteiga de cacau (1:1) / manga (1:1) / karité (1,2:1)",
+     "1:1 a 1,2:1",
+     "Perde o toque 'seco'; acrescente 2% de cera de abelha se precisar de firmeza."
+    ]
+   ]
+  },
+  "oleos": {
+   "colunas": [
+    "Óleo vegetal",
+    "Característica",
+    "Substituir por",
+    "Proporção",
+    "Efeito / observação"
+   ],
+   "linhas": [
+    [
+     "Óleo de coco",
+     "Sólido abaixo de 24 °C, toque graxo, estável.",
+     "Óleo de coco fracionado (1:1) / manteiga de cupuaçu (0,8:1)",
+     "1:1",
+     "O fracionado é sempre líquido e mais leve; em esfoliantes, perde o efeito 'cremoso' a frio."
+    ],
+    [
+     "Óleo de amêndoas doces",
+     "Leve, absorção média, neutro.",
+     "Óleo de semente de girassol (1:1) / uva (1:1) / jojoba (0,8:1)",
+     "1:1",
+     "Girassol é mais barato e leve; uva é mais seco; jojoba é mais estável."
+    ],
+    [
+     "Óleo de semente de uva",
+     "Muito leve, toque seco.",
+     "Óleo de girassol (1:1) / amêndoas (1:1) / jojoba (1:1)",
+     "1:1",
+     "Amêndoas deixa um pouco mais rico; jojoba tem toque semelhante."
+    ],
+    [
+     "Óleo de abacate",
+     "Rico, verde, mais denso.",
+     "Óleo de amêndoas (1:1) / óleo de gergelim (1:1) / macadâmia (1:1)",
+     "1:1",
+     "Menos nutritivo em peles bem secas: some 5% de manteiga de karité."
+    ],
+    [
+     "Óleo de jojoba",
+     "Cera líquida, super estável, similar ao sebo.",
+     "Óleo de semente de uva (1,2:1) / girassol alto oleico (1:1)",
+     "1:1 a 1,2:1",
+     "Perde a estabilidade e a validade longa; reduza validade em 1 ou 2 meses."
+    ],
+    [
+     "Óleo de rosa mosqueta",
+     "Rico em ácidos graxos essenciais; oxida rápido.",
+     "Óleo de jojoba (1:1) / semente de uva (1:1) / amêndoas (1:1)",
+     "1:1",
+     "Perde a ação de renovação típica, mas ganha estabilidade."
+    ],
+    [
+     "Óleo de girassol",
+     "Leve, barato, neutro.",
+     "Óleo de semente de uva (1:1) / amêndoas (1:1) / canola (1:1)",
+     "1:1",
+     "Escolha o 'alto oleico' para durar mais."
+    ],
+    [
+     "Óleo de rícino (mamona)",
+     "Muito viscoso, brilho intenso, usado em lip gloss e produtos capilares.",
+     "Óleo de jojoba + 5% de cera (0,9:1) / óleo de amêndoas + 5% de manteiga de cacau",
+     "1:1 (em volume)",
+     "Perde viscosidade e brilho 'molhado'; adicione 3–5% de cera para recuperar corpo."
+    ]
+   ]
+  },
+  "ceras": {
+   "colunas": [
+    "Cera",
+    "Ponto de fusão aprox.",
+    "Substituir por",
+    "Proporção",
+    "Efeito / observação"
+   ],
+   "linhas": [
+    [
+     "Cera de abelha",
+     "62–64 °C; maciez, aderência, brilho moderado.",
+     "Candelila (cera vegetal) / carnaúba",
+     "Candelila: 50% da quantidade; Carnaúba: 30 a 50%",
+     "Opção vegana. Mais dura e brilhante; reduza a quantidade para não ficar quebradiça."
+    ],
+    [
+     "Cera de carnaúba",
+     "82–86 °C; dura, super brilho.",
+     "Cera de abelha / candelila",
+     "Abelha: 2x a quantidade; Candelila: 1,2:1",
+     "Perde dureza e brilho; ótima para stick balm, requer mais cera de abelha."
+    ],
+    [
+     "Cera de candelila",
+     "68–73 °C; dura, brilho e aderência.",
+     "Cera de abelha / carnaúba",
+     "Abelha: 2x; Carnaúba: 0,7:1",
+     "Abelha dá toque mais macio e menos brilho. Carnaúba deixa mais dura."
+    ]
+   ]
+  },
+  "esfoliantes": {
+   "colunas": [
+    "Esfoliante",
+    "Intensidade",
+    "Substituir por",
+    "Proporção",
+    "Uso indicado e observação"
+   ],
+   "linhas": [
+    [
+     "Açúcar cristal",
+     "Média",
+     "Açúcar demerara (1:1) / refinado (1:1)",
+     "1:1",
+     "Cristal: corpo. Demerara: um pouco mais suave. Refinado: mais fino, ótimo para lábios."
+    ],
+    [
+     "Açúcar mascavo",
+     "Suave e úmido",
+     "Açúcar demerara + 3% de glicerina",
+     "1:1",
+     "Mais úmido e dissolve fácil; perde o aroma de melaço."
+    ],
+    [
+     "Açúcar refinado",
+     "Suave",
+     "Açúcar mascavo ou demerara triturado",
+     "1:1",
+     "Ideal para lábios e rosto; evite cristais grandes."
+    ],
+    [
+     "Sal grosso",
+     "Forte",
+     "Sal marinho moído (1:1) / sal rosa grosso (1:1) / açúcar cristal (1,5:1)",
+     "1:1",
+     "Não use em pele machucada, nem no rosto. Açúcar é mais suave e se dissolve."
+    ],
+    [
+     "Sal rosa fino",
+     "Médio",
+     "Sal marinho fino (1:1) / açúcar cristal (1,2:1)",
+     "1:1",
+     "Sal rosa tem minerais, mas efeito esfoliante semelhante ao marinho."
+    ],
+    [
+     "Argila verde",
+     "Suave, absorvente",
+     "Argila branca (1:1) / rosa (1:1) / preta (0,8:1)",
+     "1:1",
+     "Branca é a mais suave. Rosa, intermediária. Preta é mais absorvente e purificante."
+    ],
+    [
+     "Argila branca",
+     "Muito suave",
+     "Argila rosa (1:1) / caulim (1:1)",
+     "1:1",
+     "Para pele sensível. Caulim é a mesma argila, com pureza variável."
+    ],
+    [
+     "Sementes de papoula",
+     "Suave",
+     "Sementes de uva moídas (1:1) / farelo de arroz fino (1:1)",
+     "1:1",
+     "Para esfoliação leve de rosto e corpo; evite sementes pontiagudas no rosto."
+    ],
+    [
+     "Sementes de uva moídas",
+     "Média",
+     "Café moído fino (1:1) / farelo de aveia (1,2:1)",
+     "1:1",
+     "Pesada; cuidado nos lábios e ao redor dos olhos."
+    ],
+    [
+     "Café moído",
+     "Média, estimulante",
+     "Sementes de uva (1:1) / açúcar mascavo (1,2:1) + 5% de cacau em pó",
+     "1:1",
+     "Café é usado em esfoliantes anticelulite; escureça levemente a pele e a banheira."
+    ]
+   ]
+  },
+  "climaQuente": {
+   "titulo": "Clima quente (acima de 30 °C)",
+   "problemas": [
+    "Manteigas, bálsamos e lip balms amolecem, escorrem ou suam óleo.",
+    "Barras e pastilhas derretem ou deformam.",
+    "Cremes podem separar se ficarem no sol.",
+    "Óleos oxidam e ficam rançosos mais rápido."
+   ],
+   "ajustes": [
+    {
+     "item": "Manteigas",
+     "ajuste": "Prefira cacau, manga e ucuúba (mais firmes). Reduza em 20 a 30% as manteigas moles (cupuaçu, karité mole)."
+    },
+    {
+     "item": "Ceras",
+     "ajuste": "Aumente a cera em 10 a 20%. Para bálsamos e lip balms, troque 1/3 da cera de abelha por carnaúba."
+    },
+    {
+     "item": "Óleos",
+     "ajuste": "Reduza em 10 a 15% os óleos muito fluidos e dê preferência a óleos estáveis (jojoba, coco fracionado)."
+    },
+    {
+     "item": "Estocagem",
+     "ajuste": "Armazene em local arejado e escuro; na geladeira nos dias mais quentes. Evite carros e vitrines."
+    },
+    {
+     "item": "Embalagem",
+     "ajuste": "Use potes de vidro com tampa de rosca e tubos para lip balm bem fechados; não deixe expostos ao sol."
+    },
+    {
+     "item": "Transporte",
+     "ajuste": "Embale com saquinhos térmicos ou caixas ventiladas; evite despachar nas horas mais quentes."
+    }
+   ]
+  },
+  "climaFrio": {
+   "titulo": "Clima frio (abaixo de 18 °C)",
+   "problemas": [
+    "Manteigas e bálsamos ficam duros demais e difíceis de espalhar.",
+    "Óleo de coco e manteigas ficam sólidos nos frascos.",
+    "Lip balms ficam quebradiços."
+   ],
+   "ajustes": [
+    {
+     "item": "Manteigas",
+     "ajuste": "Prefira karité e cupuaçu (mais macios). Reduza cacau e ucuúba em 20 a 30%."
+    },
+    {
+     "item": "Ceras",
+     "ajuste": "Reduza 10 a 20% de cera; mantenha só a necessária para dar corpo."
+    },
+    {
+     "item": "Óleos",
+     "ajuste": "Aumente em 10 a 15% os óleos líquidos (amêndoas, girassol, abacate)."
+    },
+    {
+     "item": "Óleo de coco",
+     "ajuste": "Substitua parte por óleo de coco fracionado, que não endurece no frio."
+    },
+    {
+     "item": "Uso",
+     "ajuste": "Oriente a esquentar o pote entre as mãos por alguns segundos antes de usar."
+    }
+   ]
+  },
+  "semFragrancia": {
+   "titulo": "Guia completo para versões 100% sem fragrância",
+   "porQue": "Fragrâncias e óleos essenciais estão entre os principais causadores de alergia de contato. Versões sem perfume são indicadas para peles sensíveis, atópicas, bebês (com orientação), gestantes e para quem prefere aromas neutros.",
+   "passos": [
+    "Omita o óleo essencial ou a essência da receita. Se a fórmula for em %, devolva esse percentual ao ingrediente-base (água, óleo ou manteiga).",
+    "Para manter o peso: some o mesmo peso do óleo vegetal principal (em receitas oleosas) ou da água destilada (em receitas aquosas).",
+    "Escolha matérias-primas refinadas e desodorizadas: manteiga de karité refinada, manteiga de cacau desodorizada, óleo de coco refinado. Elas têm cheiro mais neutro.",
+    "Mascare cheiros fortes sem perfumar: argilas, amido e óleos suaves (amêndoas, uva, jojoba) mudam pouco o aroma.",
+    "Atenção ao frescor: sem óleo essencial (que tem leve ação antioxidante), mantenha 0,5 a 1% de vitamina E nas receitas oleosas e dê preferência a óleos estáveis.",
+    "Lábios e peles sensíveis: em lip oils e lip balms, a versão sem fragrância costuma ser a mais segura e mais agradável; some um toque de sabor natural com mel, que é opcional.",
+    "Sem aroma, o cheiro 'natural' das matérias-primas fica evidente. Isso é normal. Armazene bem e fique atento ao cheiro rançoso (sinal de oxidação).",
+    "Faça o teste de toque (veja o Guia de Início Rápido) mesmo em versões sem fragrância: alergia pode ocorrer a qualquer ingrediente."
+   ],
+   "prontasNaColecao": {
+    "MCB": {
+     "total": 110,
+     "semFragrancia": 22
+    },
+    "OCB": {
+     "total": 55,
+     "semFragrancia": 10
+    },
+    "SBE": {
+     "total": 85,
+     "semFragrancia": 15
+    },
+    "LOL": {
+     "total": 70,
+     "semFragrancia": 20
+    },
+    "SPB": {
+     "total": 40,
+     "semFragrancia": 10
+    },
+    "MPU": {
+     "total": 45,
+     "semFragrancia": 9
+    },
+    "BSP": {
+     "total": 37,
+     "semFragrancia": 0
+    },
+    "DES": {
+     "total": 10,
+     "semFragrancia": 3
+    }
+   },
+   "tabelaSubstituicao": {
+    "colunas": [
+     "Se a receita pede...",
+     "Para versão sem fragrância..."
+    ],
+    "linhas": [
+     [
+      "Óleo essencial de lavanda/camomila (gotas)",
+      "Omitir e acrescentar 1 g de óleo vegetal para cada 20 gotas (cerca de 1 ml)."
+     ],
+     [
+      "Óleo essencial cítrico (laranja, tangerina)",
+      "Omitir; considerar 1 a 2% de extrato de calêndula em óleo para dar leve aroma natural."
+     ],
+     [
+      "Essência cosmética (fragrância)",
+      "Omitir; manter o restante igual. Aumentar 0,5% de óleo vegetal para o peso final."
+     ],
+     [
+      "Hidrolato aromático (hortelã, lavanda)",
+      "Trocar por água destilada ou hidrolato de camomila ou de rosas, mais suave."
+     ],
+     [
+      "Mentol ou hortelã em lábios e pés",
+      "Omitir. Se quiser sensação refrescante, use 1% de aloe vera em gel."
+     ]
+    ]
+   }
+  }
+ },
+ "bonus3CadernoFabricante": {
+  "titulo": "Caderno do Fabricante: Lotes e Custos",
+  "intro": "Cada lote é uma experiência e cada experiência deve ficar registrada. Quem anota repete o sucesso, corrige o erro e sabe exatamente quanto gastou. Imprima as páginas deste caderno e crie o seu histórico profissional.",
+  "planejadorMensal": {
+   "titulo": "Planejador Mensal de Produção",
+   "cabecalho": [
+    "Mês/Ano",
+    "Meta de faturamento (R$)",
+    "Meta de unidades",
+    "Datas comemorativas do mês"
+   ],
+   "colunasSemana": [
+    "Semana",
+    "Produtos a produzir",
+    "Lote (g/un)",
+    "Insumos a comprar",
+    "Dia de produção",
+    "Dia de envase/rótulo",
+    "Observações"
+   ],
+   "linhas": 5,
+   "rodape": [
+    "Resumo do mês: lotes feitos, unidades vendidas, custo total, receita, lucro",
+    "Aprendizados do mês",
+    "Ideias para o próximo mês"
+   ]
+  },
+  "fichaTecnicaLote": {
+   "titulo": "Ficha Técnica de Lote",
+   "campos": [
+    {
+     "grupo": "Identificação",
+     "itens": [
+      "Código do lote (ex.: MCB001-261227-A)",
+      "ID da receita",
+      "Nome do produto",
+      "Data de fabricação",
+      "Data de validade",
+      "Responsável"
+     ]
+    },
+    {
+     "grupo": "Quantidades",
+     "itens": [
+      "Quantidade total produzida (g)",
+      "Número de unidades",
+      "Embalagem usada",
+      "Perdas (g)"
+     ]
+    },
+    {
+     "grupo": "Ingredientes e rastreio",
+     "itens": [
+      "Ingrediente",
+      "Quantidade (g)",
+      "Fornecedor",
+      "Lote do fornecedor",
+      "Validade do fornecedor"
+     ]
+    },
+    {
+     "grupo": "Controle do processo",
+     "itens": [
+      "Temperatura máxima atingida",
+      "Tempo de preparo",
+      "pH final (se houver água)",
+      "Aspecto, cor e odor",
+      "Textura aprovada? (sim/não)",
+      "Observações"
+     ]
+    },
+    {
+     "grupo": "Custos",
+     "itens": [
+      "Custo dos insumos",
+      "Custo da embalagem",
+      "Custo do rótulo",
+      "Mão de obra",
+      "Custo total do lote",
+      "Custo por unidade",
+      "Preço de venda"
+     ]
+    },
+    {
+     "grupo": "Estabilidade (após 7, 15 e 30 dias)",
+     "itens": [
+      "Aspecto",
+      "Cor",
+      "Cheiro",
+      "Textura",
+      "pH",
+      "Aprovado?"
+     ]
+    }
+   ],
+   "exemploCodigo": "Formato sugerido: SIGLA da receita + AAMMDD + letra do lote. Ex.: MCB001-261227-A."
+  },
+  "diarioTestes": {
+   "titulo": "Diário de Testes e Ajustes",
+   "colunas": [
+    "Data",
+    "Receita / ID",
+    "O que mudei (uma variável por vez)",
+    "Resultado (textura, aroma, absorção)",
+    "Nota de 1 a 5",
+    "Decisão (manter, ajustar, descartar)",
+    "Próximo teste"
+   ],
+   "linhas": 12,
+   "exemploPreenchido": {
+    "Data": "27/12",
+    "Receita / ID": "MCB-001",
+    "O que mudei (uma variável por vez)": "Reduzi o amido de 10 g para 6 g",
+    "Resultado (textura, aroma, absorção)": "Mais cremosa, menos pó branco na pele",
+    "Nota de 1 a 5": "4",
+    "Decisão (manter, ajustar, descartar)": "Manter",
+    "Próximo teste": "Testar 5 g de karité a mais"
+   }
+  },
+  "listaMestraCompras": {
+   "titulo": "Lista Mestra de Compras (marque e anote)",
+   "colunas": [
+    "Item",
+    "Marca/Fornecedor",
+    "Estoque atual",
+    "Estoque mínimo",
+    "Qtd. a comprar",
+    "Preço pago",
+    "Preço por grama",
+    "Lote / Validade"
+   ],
+   "categorias": [
+    {
+     "nome": "Manteigas",
+     "itens": [
+      "Karité refinada",
+      "Cacau desodorizada",
+      "Manga",
+      "Cupuaçu",
+      "Ucuúba"
+     ]
+    },
+    {
+     "nome": "Óleos vegetais",
+     "itens": [
+      "Amêndoas doces",
+      "Semente de uva",
+      "Coco (extravirgem e fracionado)",
+      "Abacate",
+      "Jojoba",
+      "Rosa mosqueta",
+      "Girassol",
+      "Rícino"
+     ]
+    },
+    {
+     "nome": "Ceras e espessantes",
+     "itens": [
+      "Cera de abelha",
+      "Candelila",
+      "Carnaúba",
+      "Álcool cetearílico",
+      "Polawax",
+      "Olivem 1000",
+      "BTMS-50"
+     ]
+    },
+    {
+     "nome": "Ativos e conservantes",
+     "itens": [
+      "Vitamina E",
+      "D-pantenol",
+      "Glicerina",
+      "Conservante (Nipaguard/Spectrastat/Optiphen)",
+      "Ácido cítrico"
+     ]
+    },
+    {
+     "nome": "Esfoliantes, sais e argilas",
+     "itens": [
+      "Açúcar cristal",
+      "Açúcar mascavo",
+      "Sal grosso",
+      "Sal rosa",
+      "Bicarbonato",
+      "Argilas",
+      "Café"
+     ]
+    },
+    {
+     "nome": "Fragrâncias e cores",
+     "itens": [
+      "Óleos essenciais",
+      "Essências cosméticas",
+      "Corantes e micas"
+     ]
+    },
+    {
+     "nome": "Embalagens e rótulos",
+     "itens": [
+      "Potes de vidro 200 g",
+      "Frascos 100 ml",
+      "Tubos de lip balm",
+      "Bisnagas",
+      "Etiquetas",
+      "Caixas e sacolas",
+      "Fitas e papel kraft"
+     ]
+    }
+   ]
+  },
+  "exemploCusto": {
+   "produto": "Manteiga Corporal Batida de Lavanda e Camomila (MCB-001): lote de 200 g envasado em 2 potes de 100 g",
+   "observacao": "Valores ilustrativos: troque pelos preços que você realmente pagou, conforme as notas fiscais de compra.",
+   "insumos": [
+    {
+     "item": "Manteiga de karité refinada",
+     "quantidade": "90 g",
+     "precoPorGrama": "R$ 0,12",
+     "custo": "R$ 10,80"
+    },
+    {
+     "item": "Manteiga de cacau desodorizada",
+     "quantidade": "30 g",
+     "precoPorGrama": "R$ 0,11",
+     "custo": "R$ 3,30"
+    },
+    {
+     "item": "Óleo de amêndoas doces (70 ml)",
+     "quantidade": "70 ml",
+     "precoPorGrama": "R$ 0,12",
+     "custo": "R$ 8,40"
+    },
+    {
+     "item": "Amido de milho",
+     "quantidade": "10 g",
+     "precoPorGrama": "R$ 0,03",
+     "custo": "R$ 0,30"
+    },
+    {
+     "item": "Vitamina E oleosa (10 gotas ≈ 0,5 g)",
+     "quantidade": "0,5 g",
+     "precoPorGrama": "R$ 0,60",
+     "custo": "R$ 0,30"
+    },
+    {
+     "item": "Óleo essencial de lavanda (20 gotas ≈ 0,6 g)",
+     "quantidade": "0,6 g",
+     "precoPorGrama": "R$ 3,00",
+     "custo": "R$ 1,80"
+    },
+    {
+     "item": "Óleo essencial de camomila-romana (20 gotas ≈ 0,6 g)",
+     "quantidade": "0,6 g",
+     "precoPorGrama": "R$ 5,00",
+     "custo": "R$ 3,00"
+    }
+   ],
+   "totalInsumosDoLote": "R$ 27,90",
+   "unidadesNoLote": 2,
+   "insumosPorUnidade": "R$ 13,95",
+   "outrosCustosPorUnidade": [
+    {
+     "item": "Pote de vidro âmbar 100 g com tampa",
+     "custo": "R$ 3,50"
+    },
+    {
+     "item": "Rótulo impresso + tag",
+     "custo": "R$ 0,80"
+    },
+    {
+     "item": "Mão de obra (0,5 h do lote a R$ 10,00/h, dividida por 2)",
+     "custo": "R$ 2,50"
+    }
+   ],
+   "subtotal": "R$ 20,75",
+   "perdas5pct": "R$ 1,04",
+   "rateioDespesasFixas": "R$ 1,50",
+   "custoTotalPorUnidade": "R$ 23,29",
+   "precoMinimo3x": "R$ 69,86",
+   "precoIdeal4x": "R$ 93,15",
+   "precoPraticado": "R$ 69,90",
+   "lucroBrutoPorUnidade": "R$ 46,61",
+   "margemSobrePreco": "67%",
+   "markup": "3,0x",
+   "formulas": {
+    "custo": "Custo = insumos + embalagem + rótulo + mão de obra + perdas (5%) + rateio de despesas fixas",
+    "preco": "Preço = Custo × 3 (venda direta) ou × 4 (revenda, feiras, marketplace)",
+    "margem": "Margem % = (Preço - Custo) ÷ Preço × 100"
+   },
+   "nota": "O valor da hora (R$ 10,00) é meramente ilustrativo: defina o seu com base na sua meta de renda."
+  },
+  "tabelasConversao": {
+   "gotasParaMl": {
+    "colunas": [
+     "Líquido",
+     "Gotas por 1 ml (aprox.)",
+     "1 colher de chá (5 ml)",
+     "1 colher de sopa (15 ml)"
+    ],
+    "linhas": [
+     [
+      "Água / hidrolato",
+      "20 gotas",
+      "≈ 100 gotas",
+      "≈ 300 gotas"
+     ],
+     [
+      "Óleo vegetal",
+      "28 a 32 gotas",
+      "≈ 150 gotas",
+      "≈ 450 gotas"
+     ],
+     [
+      "Óleo essencial",
+      "30 a 40 gotas (depende da viscosidade)",
+      "≈ 175 gotas",
+      "≈ 525 gotas"
+     ],
+     [
+      "Álcool",
+      "40 a 50 gotas",
+      "≈ 225 gotas",
+      "≈ 675 gotas"
+     ]
+    ]
+   },
+   "gotasNota": "As gotas variam de acordo com o conta-gotas e o líquido. Use como estimativa e prefira pesar em balança para produtos que precisam de precisão (conservantes e ativos).",
+   "colheresParaGramas": {
+    "colunas": [
+     "Ingrediente",
+     "1 colher de chá (g)",
+     "1 colher de sopa (g)"
+    ],
+    "linhas": [
+     [
+      "Água",
+      "5",
+      "15"
+     ],
+     [
+      "Óleo vegetal",
+      "4,5",
+      "13"
+     ],
+     [
+      "Mel",
+      "7",
+      "21"
+     ],
+     [
+      "Manteiga de karité (derretida)",
+      "4,5",
+      "13"
+     ],
+     [
+      "Manteiga de karité (sólida, ralada)",
+      "3",
+      "9"
+     ],
+     [
+      "Açúcar cristal",
+      "4",
+      "12"
+     ],
+     [
+      "Açúcar mascavo",
+      "4",
+      "13"
+     ],
+     [
+      "Sal grosso",
+      "5",
+      "15"
+     ],
+     [
+      "Bicarbonato de sódio",
+      "5,5",
+      "16"
+     ],
+     [
+      "Argila (verde/branca)",
+      "2,5",
+      "8"
+     ],
+     [
+      "Amido de milho",
+      "3",
+      "8"
+     ],
+     [
+      "Café moído",
+      "2",
+      "6"
+     ],
+     [
+      "Glicerina",
+      "6",
+      "19"
+     ]
+    ]
+   },
+   "colheresNota": "Medidas com colher rasa, aproximadas. Pesar é sempre mais preciso.",
+   "percentualParaGramas": {
+    "colunas": [
+     "% da fórmula",
+     "100 g",
+     "250 g",
+     "500 g",
+     "1 kg"
+    ],
+    "linhas": [
+     [
+      "0,5%",
+      "0,5 g",
+      "1,25 g",
+      "2,5 g",
+      "5 g"
+     ],
+     [
+      "1%",
+      "1 g",
+      "2,5 g",
+      "5 g",
+      "10 g"
+     ],
+     [
+      "2%",
+      "2 g",
+      "5 g",
+      "10 g",
+      "20 g"
+     ],
+     [
+      "3%",
+      "3 g",
+      "7,5 g",
+      "15 g",
+      "30 g"
+     ],
+     [
+      "4%",
+      "4 g",
+      "10 g",
+      "20 g",
+      "40 g"
+     ],
+     [
+      "5%",
+      "5 g",
+      "12,5 g",
+      "25 g",
+      "50 g"
+     ],
+     [
+      "8%",
+      "8 g",
+      "20 g",
+      "40 g",
+      "80 g"
+     ],
+     [
+      "10%",
+      "10 g",
+      "25 g",
+      "50 g",
+      "100 g"
+     ],
+     [
+      "15%",
+      "15 g",
+      "37,5 g",
+      "75 g",
+      "150 g"
+     ],
+     [
+      "20%",
+      "20 g",
+      "50 g",
+      "100 g",
+      "200 g"
+     ],
+     [
+      "25%",
+      "25 g",
+      "62,5 g",
+      "125 g",
+      "250 g"
+     ],
+     [
+      "30%",
+      "30 g",
+      "75 g",
+      "150 g",
+      "300 g"
+     ],
+     [
+      "40%",
+      "40 g",
+      "100 g",
+      "200 g",
+      "400 g"
+     ],
+     [
+      "50%",
+      "50 g",
+      "125 g",
+      "250 g",
+      "500 g"
+     ]
+    ]
+   }
+  },
+  "calendarioSazonal": [
+   {
+    "data": "Dia da Mulher",
+    "quando": "8 de março",
+    "antecedencia": "4 a 6 semanas",
+    "kits": "Kit spa: manteiga corporal + esfoliante + lip balm",
+    "dica": "Produza desde meados de fevereiro; abra encomendas 3 semanas antes."
+   },
+   {
+    "data": "Páscoa",
+    "quando": "Março ou abril (data móvel)",
+    "antecedencia": "4 semanas",
+    "kits": "Ovos de banho (bombas), kit 'trufas de banho', sabonetes em formato de coelho",
+    "dica": "Embalagens de papel kraft, cores pastel e laços."
+   },
+   {
+    "data": "Dia das Mães",
+    "quando": "2º domingo de maio",
+    "antecedencia": "6 a 8 semanas",
+    "kits": "Kit presente com 3 a 5 itens (creme de mãos, sais, hidratante, sabonete)",
+    "dica": "Maior data do ano para cosméticos presenteáveis. Abra reservas em abril."
+   },
+   {
+    "data": "Dia dos Namorados",
+    "quando": "12 de junho",
+    "antecedencia": "4 semanas",
+    "kits": "Kit casal, óleos de massagem, sais com pétalas, body splash sensual",
+    "dica": "Foque em fragrâncias doces e embalagens vermelhas e rosé."
+   },
+   {
+    "data": "Dia dos Pais",
+    "quando": "2º domingo de agosto",
+    "antecedencia": "4 semanas",
+    "kits": "Kit barba e corpo, desodorante natural, balm pós-barba, sabonete esfoliante",
+    "dica": "Fragrâncias amadeiradas e cítricas, embalagens sóbrias."
+   },
+   {
+    "data": "Dia do Cliente",
+    "quando": "15 de setembro",
+    "antecedencia": "2 a 3 semanas",
+    "kits": "Mini kits de degustação e brindes de agradecimento",
+    "dica": "Ótimo para fidelizar: ofereça cupom e brinde nas compras acima de um valor."
+   },
+   {
+    "data": "Black Friday",
+    "quando": "Última sexta-feira de novembro",
+    "antecedencia": "6 semanas",
+    "kits": "Combos com 2 ou 3 produtos e kits maiores",
+    "dica": "Calcule o desconto sobre a margem de 4x; não venda abaixo do custo."
+   },
+   {
+    "data": "Natal e fim de ano",
+    "quando": "25 de dezembro (vendas de novembro a 20/12)",
+    "antecedencia": "8 semanas",
+    "kits": "Kit Natal (3 a 5 itens), amigo secreto, mini kits para lembrancinhas",
+    "dica": "Embalagens especiais; garanta o envio antes do prazo das transportadoras."
+   }
+  ]
+ },
+ "bonus4RotulosTags": {
+  "titulo": "Kit de Rótulos, Tags e Embalagens para Imprimir",
+  "intro": "Doze modelos prontos para imprimir em folha A4. Use papel adesivo fosco ou couchê 180 g, imprima na escala 100% (sem 'ajustar à página'), confira a impressão em uma folha de teste e recorte nas marcações de corte.",
+  "dicasImpressao": [
+   "Imprima em 100% (tamanho real), sem margens extras.",
+   "Use papel adesivo fosco ou vegetal para um visual premium.",
+   "Plote ou imprima em impressora jato de tinta com tinta pigmentada, que resiste à umidade.",
+   "Cubra rótulos que terão contato com óleo com verniz spray ou fita transparente.",
+   "Recorte com estilete e régua, ou use uma cortadora de papel e tesoura."
+  ],
+  "modelos": [
+   {
+    "n": 1,
+    "nome": "Rótulo redondo botânico 5 cm",
+    "forma": "Círculo",
+    "larguraMm": 50,
+    "alturaMm": 50,
+    "colunas": 3,
+    "linhas": 4,
+    "porFolha": 12,
+    "uso": "Tampa e frente de potes 30 a 100 g",
+    "campos": [
+     "Marca",
+     "Produto",
+     "Peso"
+    ],
+    "estilo": "Folhas de oliveira em volta, creme e verde-sálvia"
+   },
+   {
+    "n": 2,
+    "nome": "Rótulo redondo selo 5 cm (terracota)",
+    "forma": "Círculo",
+    "larguraMm": 50,
+    "alturaMm": 50,
+    "colunas": 3,
+    "linhas": 4,
+    "porFolha": 12,
+    "uso": "Tampa de potes de manteiga, esfoliante e balm",
+    "campos": [
+     "Marca",
+     "Produto",
+     "Ingrediente-destaque"
+    ],
+    "estilo": "Fundo terracota suave, tipografia clara"
+   },
+   {
+    "n": 3,
+    "nome": "Rótulo retangular pote 200 g",
+    "forma": "Retângulo",
+    "larguraMm": 90,
+    "alturaMm": 55,
+    "colunas": 2,
+    "linhas": 4,
+    "porFolha": 8,
+    "uso": "Frente de potes de 200 g",
+    "campos": [
+     "Marca",
+     "Produto",
+     "Peso",
+     "Ingredientes",
+     "Lote",
+     "Validade"
+    ],
+    "estilo": "Moldura botânica fina e cantos arredondados"
+   },
+   {
+    "n": 4,
+    "nome": "Rótulo pote 200 g, versão minimalista",
+    "forma": "Retângulo",
+    "larguraMm": 90,
+    "alturaMm": 55,
+    "colunas": 2,
+    "linhas": 4,
+    "porFolha": 8,
+    "uso": "Potes de 200 g, linha neutra e sem perfume",
+    "campos": [
+     "Marca",
+     "Produto",
+     "Peso",
+     "Lote",
+     "Validade"
+    ],
+    "estilo": "Fundo creme, tipografia serifada elegante"
+   },
+   {
+    "n": 5,
+    "nome": "Rótulo frasco 100 ml",
+    "forma": "Retângulo vertical",
+    "larguraMm": 40,
+    "alturaMm": 70,
+    "colunas": 4,
+    "linhas": 3,
+    "porFolha": 12,
+    "uso": "Frascos de óleos, body splashes e loções",
+    "campos": [
+     "Marca",
+     "Produto",
+     "Volume",
+     "Modo de uso",
+     "Lote",
+     "Validade"
+    ],
+    "estilo": "Faixa vertical verde-sálvia com detalhe botânico"
+   },
+   {
+    "n": 6,
+    "nome": "Rótulo tubo de lip balm 5 g",
+    "forma": "Faixa fina",
+    "larguraMm": 55,
+    "alturaMm": 18,
+    "colunas": 3,
+    "linhas": 10,
+    "porFolha": 30,
+    "uso": "Tubos de lip balm e batons hidratantes",
+    "campos": [
+     "Marca",
+     "Sabor/Aroma",
+     "Peso"
+    ],
+    "estilo": "Faixa horizontal com folhinhas e nome em destaque"
+   },
+   {
+    "n": 7,
+    "nome": "Selo de lote e validade",
+    "forma": "Retângulo pequeno",
+    "larguraMm": 35,
+    "alturaMm": 20,
+    "colunas": 4,
+    "linhas": 10,
+    "porFolha": 40,
+    "uso": "Fundo de potes, caixas e saquinhos",
+    "campos": [
+     "Lote",
+     "Fabricação",
+     "Validade"
+    ],
+    "estilo": "Caixa simples com linhas para preenchimento à mão"
+   },
+   {
+    "n": 8,
+    "nome": "Selo de lote e validade redondo",
+    "forma": "Círculo",
+    "larguraMm": 25,
+    "alturaMm": 25,
+    "colunas": 6,
+    "linhas": 8,
+    "porFolha": 48,
+    "uso": "Lacres e tampas",
+    "campos": [
+     "Lote",
+     "Validade"
+    ],
+    "estilo": "Círculo terracota com contorno"
+   },
+   {
+    "n": 9,
+    "nome": "Cartão de cuidados e conservação",
+    "forma": "Cartão",
+    "larguraMm": 90,
+    "alturaMm": 55,
+    "colunas": 2,
+    "linhas": 4,
+    "porFolha": 8,
+    "uso": "Dentro de kits e junto a cada produto",
+    "campos": [
+     "Modo de uso",
+     "Conservação",
+     "Atenção"
+    ],
+    "estilo": "Fundo creme com ícones simples e bordas botânicas"
+   },
+   {
+    "n": 10,
+    "nome": "Cartão de agradecimento",
+    "forma": "Cartão",
+    "larguraMm": 90,
+    "alturaMm": 55,
+    "colunas": 2,
+    "linhas": 4,
+    "porFolha": 8,
+    "uso": "Sacolas e caixas de envio",
+    "campos": [
+     "Mensagem",
+     "Instagram/WhatsApp"
+    ],
+    "estilo": "Folhagem sutil e frase manuscrita"
+   },
+   {
+    "n": 11,
+    "nome": "Tag de presente com furo",
+    "forma": "Tag",
+    "larguraMm": 50,
+    "alturaMm": 80,
+    "colunas": 3,
+    "linhas": 3,
+    "porFolha": 9,
+    "uso": "Fita de cetim nos potes e kits",
+    "campos": [
+     "Para",
+     "De",
+     "Mensagem"
+    ],
+    "estilo": "Furo para fita, folhas e fundo creme"
+   },
+   {
+    "n": 12,
+    "nome": "Cinta de sabonete / barra",
+    "forma": "Faixa",
+    "larguraMm": 180,
+    "alturaMm": 50,
+    "colunas": 1,
+    "linhas": 4,
+    "porFolha": 4,
+    "uso": "Barras, sabonetes, shampoos sólidos",
+    "campos": [
+     "Marca",
+     "Produto",
+     "Peso",
+     "Ingredientes",
+     "Lote",
+     "Validade"
+    ],
+    "estilo": "Faixa longa para envolver a barra com cola ou fita"
+   }
+  ],
+  "marcacoesDeCorte": "Todas as folhas têm marcas de corte nos cantos de cada modelo e linhas tracejadas para guiar o recorte."
+ }
+}
