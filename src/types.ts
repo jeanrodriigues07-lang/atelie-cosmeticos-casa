@@ -17,4 +17,4 @@ export interface Recipe {
   storage: string
 }
 
-export type TabId = 'receitas' | 'comece' | 'calculadora' | 'bonus' | 'instalar'
+export type TabId = 'receitas' | 'comece' | 'calculadora' | 'bonus' | 'loja' | 'instalar'

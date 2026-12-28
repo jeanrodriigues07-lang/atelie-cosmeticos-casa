@@ -1,4 +1,4 @@
-import { BookOpen, Calculator, Download, Gift, Leaf, Smartphone, Sprout } from 'lucide-react'
+import { BookOpen, Calculator, Download, Gift, Leaf, ShoppingBag, Smartphone, Sprout } from 'lucide-react'
 import type { ComponentType } from 'react'
 import type { TabId } from '../types'
 import { useInstall } from '../lib/install'
@@ -8,6 +8,7 @@ export const TABS: { id: TabId; label: string; short: string; Icon: ComponentTyp
   { id: 'comece', label: 'Comece Aqui', short: 'Comece', Icon: Sprout },
   { id: 'calculadora', label: 'Calculadora de Custo', short: 'Custo', Icon: Calculator },
   { id: 'bonus', label: 'Bônus & PDFs', short: 'Bônus', Icon: Gift },
+  { id: 'loja', label: 'Loja', short: 'Loja', Icon: ShoppingBag },
   { id: 'instalar', label: 'Instalar App', short: 'Instalar', Icon: Smartphone },
 ]
 
@@ -38,17 +39,18 @@ export function Header({ tab, go }: Props) {
           </span>
         </button>
 
-        <nav className="ml-6 hidden flex-1 items-center gap-1 md:flex" aria-label="Principal">
-          {TABS.map(({ id, label, Icon }) => (
+        <nav className="ml-6 hidden flex-1 items-center gap-1 lg:flex" aria-label="Principal">
+          {TABS.map(({ id, label, short, Icon }) => (
             <button
               key={id}
               onClick={() => go(id)}
-              className={`flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-semibold transition ${
+              title={label}
+              className={`flex items-center gap-1.5 whitespace-nowrap rounded-lg px-3 py-2 text-sm font-semibold transition ${
                 tab === id ? 'bg-sage text-white' : 'text-ink/70 hover:bg-white hover:text-sage'
               }`}
             >
               <Icon className="h-4 w-4" />
-              {label}
+              {short}
             </button>
           ))}
         </nav>
@@ -71,9 +73,9 @@ export function BottomNav({ tab, go }: Props) {
   return (
     <nav
       aria-label="Navegação"
-      className="pb-safe fixed inset-x-0 bottom-0 z-30 border-t border-line bg-white/95 backdrop-blur md:hidden"
+      className="pb-safe fixed inset-x-0 bottom-0 z-30 border-t border-line bg-white/95 backdrop-blur lg:hidden"
     >
-      <ul className="mx-auto grid max-w-xl grid-cols-5">
+      <ul className="mx-auto grid max-w-xl grid-cols-6">
         {TABS.map(({ id, short, Icon }) => {
           const on = tab === id
           const highlight = id === 'instalar' && !installed && !on
